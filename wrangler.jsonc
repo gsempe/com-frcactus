@@ -1,0 +1,17 @@
+{
+  "name": "frcactus",
+  "account_id": "926e1683842dfab8ab1ba3f2cc194c54",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "workers_dev": true,
+  "routes": [
+    {
+      "pattern": "frcactus.com",
+      "custom_domain": true
+    }
+  ]
+}
