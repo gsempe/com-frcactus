@@ -4,12 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>French Cactus</title>
+<style>
+.flags { display: flex; gap: 32px; flex-wrap: wrap; }
+.flags img { display: block; height: 80px; width: auto; box-shadow: 0 0 0 1px #ccc; }
+.flags a:hover img, .flags a:focus img { box-shadow: 0 0 0 3px #666; }
+</style>
 </head>
 <body>
 <h1>FRENCH CACTUS</h1>
-<ul>
-<li><a href="/uk/">French Cactus LTD</a> (United Kingdom)</li>
-<li><a href="/es/">French Cactus SL</a> (España)</li>
-</ul>
+<nav class="flags">
+<a href="/uk/" title="French Cactus LTD (United Kingdom)"><img src="/flags/uk.svg" alt="French Cactus LTD (United Kingdom)" width="160" height="80"></a>
+<a href="/es/" title="French Cactus SL (España)" hreflang="es"><img src="/flags/es.svg" alt="French Cactus SL (España)" width="120" height="80"></a>
+</nav>
 </body>
 </html>
