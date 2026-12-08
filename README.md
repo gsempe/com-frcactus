@@ -8,7 +8,7 @@ All three domains are served by the same Worker (`frcactus`):
 
 | Domain | Serves | Content |
 |---|---|---|
-| `frcactus.com` | `public/` as-is | Homepage with flags linking to `/es/` and `/uk/` |
+| `frcactus.com` | `public/` as-is | Homepage with flags linking to `es.frcactus.com` and `uk.frcactus.com` |
 | `es.frcactus.com` | `public/es/` | French Cactus SL (Spanish by default, English under `/en/`) |
 | `uk.frcactus.com` | `public/uk/` | French Cactus LTD |
 
