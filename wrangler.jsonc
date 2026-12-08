@@ -1,16 +1,27 @@
 {
   "name": "frcactus",
   "account_id": "926e1683842dfab8ab1ba3f2cc194c54",
+  "main": "src/index.js",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./public",
     "html_handling": "auto-trailing-slash",
-    "not_found_handling": "404-page"
+    "not_found_handling": "404-page",
+    "binding": "ASSETS",
+    "run_worker_first": true
   },
   "workers_dev": true,
   "routes": [
     {
       "pattern": "frcactus.com",
+      "custom_domain": true
+    },
+    {
+      "pattern": "es.frcactus.com",
+      "custom_domain": true
+    },
+    {
+      "pattern": "uk.frcactus.com",
       "custom_domain": true
     }
   ]
