@@ -7,11 +7,16 @@ const HOST_PREFIX = {
   "uk.frcactus.com": "/uk",
 };
 
+// Shared files served from the site root on every host.
+const SHARED_PREFIXES = ["/assets/", "/flags/"];
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     const prefix = HOST_PREFIX[url.hostname];
-    if (!prefix) return env.ASSETS.fetch(request);
+    if (!prefix || SHARED_PREFIXES.some((p) => url.pathname.startsWith(p))) {
+      return env.ASSETS.fetch(request);
+    }
 
     // es.frcactus.com/es/... -> redirect to the clean es.frcactus.com/...
     if (url.pathname === prefix || url.pathname.startsWith(prefix + "/")) {

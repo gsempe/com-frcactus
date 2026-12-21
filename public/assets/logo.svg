@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs><clipPath id="pot"><path d="M19 40H45L41.5 58H22.5Z"/></clipPath></defs>
+  <g fill="#3F7D5C">
+    <rect x="27" y="9" width="10" height="30" rx="5"/>
+    <rect x="17" y="17" width="8" height="15" rx="4"/>
+    <rect x="17" y="25" width="14" height="7" rx="3.5"/>
+    <rect x="39" y="13" width="8" height="15" rx="4"/>
+    <rect x="33" y="21" width="14" height="7" rx="3.5"/>
+  </g>
+  <circle cx="32" cy="8" r="3.6" fill="#D7263D"/>
+  <path d="M19 40H45L41.5 58H22.5Z" fill="#FAF6EE"/>
+  <g clip-path="url(#pot)" fill="#1B2A4A">
+    <rect x="15" y="44" width="34" height="3"/>
+    <rect x="15" y="50" width="34" height="3"/>
+    <rect x="15" y="56" width="34" height="3"/>
+  </g>
+  <path d="M19 40H45L41.5 58H22.5Z" fill="none" stroke="#1B2A4A" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="16" y="36" width="32" height="6" rx="2" fill="#1B2A4A"/>
+</svg>

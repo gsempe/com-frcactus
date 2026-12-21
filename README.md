@@ -18,26 +18,38 @@ So `es.frcactus.com/privacidad` serves the same file as `frcactus.com/es/privaci
 
 ```
 public/
-  index.html          homepage (flags)
-  flags/              es.svg, uk.svg
-  _redirects          /privacy and /privacy.html -> /uk/privacy
+  index.html            frcactus.com homepage (both companies)
+  assets/
+    site.css            shared "Marinière" styles (colours, fonts, layout)
+    logo.svg            logo mark (also the favicon)
+    fonts/              self-hosted Fraunces + Inter (SIL OFL, see LICENSE.txt)
+  flags/                es.svg, uk.svg
+  _redirects            /privacy and /privacy.html -> /uk/privacy
   es/
-    index.html        French Cactus SL (Spanish)
-    en/index.html     French Cactus SL (English)
-    privacidad.html   privacy policy (Spanish)
-    privacy.html      privacy policy (English)
+    index.html          French Cactus SL home (Spanish, default)
+    aviso-legal.html    legal notice (Spanish)
+    privacidad.html     privacy policy (Spanish)
+    privacy.html        privacy policy (English)
+    en/index.html       French Cactus SL home (English)
+    en/legal-notice.html legal notice (English)
   uk/
-    index.html        French Cactus LTD
-    privacy.html      privacy policy
-src/index.js          Worker: maps subdomains to their folder
-wrangler.jsonc        Worker config and custom domains
+    index.html          French Cactus LTD
+    privacy.html        privacy policy
+src/index.js            Worker: maps subdomains to their folder
+wrangler.jsonc          Worker config and custom domains
 ```
+
+## Brand
+
+"Marinière": navy `#1B2A4A`, poppy red `#D7263D`, cactus green `#3F7D5C`, cream `#FAF6EE`, sand `#E9DFC9`.
+Headings in Fraunces, body text in Inter. Fonts are self-hosted (no Google Fonts requests).
 
 ## How the subdomains work
 
 `src/index.js` runs before every request (`run_worker_first` in `wrangler.jsonc`):
 
-- On `es.frcactus.com` / `uk.frcactus.com` it prefixes the path with `/es` / `/uk` and serves that file. Redirects (e.g. adding a trailing slash) stay on the subdomain.
+- `/assets/` and `/flags/` are shared and served from the site root on every host.
+- On `es.frcactus.com` / `uk.frcactus.com` it prefixes other paths with `/es` / `/uk` and serves that file. Redirects (e.g. adding a trailing slash) stay on the subdomain.
 - A path that already includes the folder (e.g. `es.frcactus.com/es/privacy`) redirects permanently to the clean URL (`es.frcactus.com/privacy`).
 - Any other host (`frcactus.com`, `*.workers.dev`) is served unchanged.
 
