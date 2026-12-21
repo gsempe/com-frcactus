@@ -21,6 +21,7 @@ public/
   index.html            frcactus.com homepage (both companies)
   assets/
     site.css            shared "Marinière" styles (colours, fonts, layout)
+    projects/           project thumbnails (WebP, from each site's share image)
     logo.svg            logo mark (also the favicon)
     fonts/              self-hosted Fraunces + Inter (SIL OFL, see LICENSE.txt)
   flags/                es.svg, uk.svg

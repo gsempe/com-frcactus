@@ -181,6 +181,15 @@ p { margin: 0 0 1em; }
 .entity strong { display: block; font-family: var(--serif); font-size: 1.3rem; }
 .entity span { color: var(--text-muted); font-size: 0.95rem; }
 
+/* Projects */
+.grid.projects { grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
+.card.project { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+.card.project img { display: block; width: 100%; height: auto; aspect-ratio: 40 / 21; object-fit: cover; border-bottom: 1px solid var(--sable); }
+.project-body { padding: 24px 28px 28px; display: flex; flex-direction: column; flex: 1; }
+.project-body h3 { margin-bottom: 0.25em; }
+.project-tags { font-size: 0.8rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #2F6548; margin-bottom: 0.75em; }
+.project-link { margin-top: auto; font-weight: 600; }
+
 /* Footer */
 .site-footer { background: var(--marine); color: #DCE1EC; font-size: 0.95rem; }
 .site-footer .container {
