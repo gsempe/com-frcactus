@@ -61,6 +61,12 @@ The subdomains are attached as Worker custom domains in `wrangler.jsonc` (`route
 - Inside `public/es/` and `public/uk/`, use **relative links** (`privacy`, `en/`, `../`) so they work on both `frcactus.com/es/...` and `es.frcactus.com/...`.
 - To add another country subdomain: create `public/<cc>/`, add the host to `HOST_PREFIX` in `src/index.js`, and add a `routes` entry in `wrangler.jsonc`.
 
+## Search engines
+
+The site is public but **not indexed**: the Worker adds `X-Robots-Tag: noindex` to every response on every host.
+Don't add a `Disallow` to `robots.txt` — crawlers must be able to fetch pages to see the `noindex`.
+To allow indexing again, remove `ROBOTS_HEADER` handling in `src/index.js`.
+
 ## Deploy
 
 ```sh
